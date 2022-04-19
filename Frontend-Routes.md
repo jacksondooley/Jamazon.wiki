@@ -1,7 +1,7 @@
 # Frontend Routes
 
 * / 
- * splash
+  * splash
 
 * /login
   * SessionForm
@@ -16,4 +16,5 @@
   * ProductIndex
 
 * /cart
-  *cartIndex
+  * cartIndex
+
