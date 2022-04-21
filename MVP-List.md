@@ -1,9 +1,13 @@
 # MVP List
 
+Jamazon is a web app clone based off of Amazon.com. Users will be able to sign-up, sign-in, and sign-out of accounts on Jamazon. The website will host a myriad of different products that users will be able to add to their cart, and signed in users will be able to "check-out". All products will be nested under different category pages such as "groceries" or "books". All products will contain previous purchaser reviews and ratings, as well as allow signed-in users to write reviews.
+
 ### 1. Host on Heroku (0.5 day, 4/22)
 
 ### 2. User Authentication (2 days, 4/22-4/23) (Create, Read, Update, Destroy)
 * Allow sign-up, sign-in, sign-out
+ * renders errors for invalid sign-in/sign-up
+ * Allows signed in user to "check-out" and add reviews
 * Demo user option
 
 ### 3. Product Listings (3 days, 4/24-4/26) (Read)
@@ -28,7 +32,7 @@
 * Search different product categories
 * Search all product categories
 
-### 7. Production README (1 day, 4/30)
+### 7. Production README (0.5 day, 4/30)
 
 ## Bonus
 * Shopping List
