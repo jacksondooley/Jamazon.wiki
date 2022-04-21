@@ -20,7 +20,7 @@
 | column name | data type  | details  |
 |---|---|---|
 |  `id` |  integer | not null, primary key  |
-|  `name` | string  | not null, indexed  |
+|  `name` | string  | not null  |
 |  `description`  | text  | not null  |
 |  `category` | string  | not null, indexed  |
 | `price`  | float  | not null |
@@ -28,6 +28,7 @@
 | `updated_at`  | datetime  | not null  |
 
 * `has_many reviews`
+
 
 ## reviews
 | column name | data type  | details  |
@@ -42,6 +43,8 @@
 
 * `belongs_to user`
 * `belongs_to product`
+* index on `user_id`
+* index on `product_id`
 
 ## cart
 | column name | data type  | details  |
@@ -55,3 +58,5 @@
 
 * `belongs_to user`
 * `has_many products`
+* index on `user_id`
+* index on `product_id`
