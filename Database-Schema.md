@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## `users`
 | column name | data type  | details  |
 |---|---|---|
 |  `id` |  integer | not null, primary key  |
@@ -16,7 +16,7 @@
 * `has_many reviews`
 * `has_one cart`
 
-## products
+## `products`
 | column name | data type  | details  |
 |---|---|---|
 |  `id` |  integer | not null, primary key  |
@@ -30,7 +30,7 @@
 * `has_many reviews`
 
 
-## reviews
+## `reviews`
 | column name | data type  | details  |
 |---|---|---|
 |  `id` |  integer | not null, primary key  |
@@ -46,7 +46,7 @@
 * index on `user_id`
 * index on `product_id`
 
-## cart
+## `cart`
 | column name | data type  | details  |
 |---|---|---|
 |  `id` |  integer | not null, primary key  |
